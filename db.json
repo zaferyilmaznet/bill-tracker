@@ -1,0 +1,40 @@
+{
+  "bills": [
+    {
+      "id": "1",
+      "name": "Netflix",
+      "category": "Subscription",
+      "amount": 15.99,
+      "dueDate": "2025-10-25",
+      "frequency": "Monthly",
+      "paid": false
+    },
+    {
+      "id": "2",
+      "name": "Rent",
+      "category": "Housing",
+      "amount": 1200,
+      "dueDate": "2025-11-01",
+      "frequency": "Monthly",
+      "paid": false
+    },
+    {
+      "id": "110a",
+      "name": "Adobe",
+      "category": "Subscription",
+      "amount": 78,
+      "dueDate": "2026-01-31",
+      "frequency": "yearly",
+      "paid": false
+    },
+    {
+      "id": "ab65",
+      "name": "dsfsd",
+      "category": "sdf",
+      "amount": 34,
+      "dueDate": "2025-12-30",
+      "frequency": "yearly",
+      "paid": false
+    }
+  ]
+}

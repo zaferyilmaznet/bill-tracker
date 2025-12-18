@@ -1,0 +1,59 @@
+body {
+  font-family: system-ui, sans-serif;
+  background: #f8f9fb;
+  color: #333;
+  padding: 2rem;
+}
+
+h1 {
+  text-align: center;
+}
+
+#billList {
+  display: grid;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.bill {
+  background: white;
+  border-radius: 8px;
+  padding: 1rem;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+.paid {
+  opacity: 0.6;
+  text-decoration: line-through;
+}
+
+#billForm.hidden {
+  display: none;
+}
+
+#billForm {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  max-width: 400px;
+  margin: 1rem auto;
+}
+
+#billForm input,
+#billForm select {
+  padding: 0.5rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.bill.paid {
+  opacity: 0.7;
+  background-color: #e0ffe0;
+  text-decoration: line-through;
+}
+
+.actions {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
